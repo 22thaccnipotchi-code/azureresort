@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resort Details - Azure Resorts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-glow bg-glow--one"></div>
+  <div class="bg-glow bg-glow--two"></div>
+
+  <header class="hero">
+    <nav class="nav">
+      <div class="logo">
+        <span class="logo__mark">✦</span>
+        <span class="logo__text">Azure Resorts</span>
+      </div>
+      <div class="nav__links">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="index.html#resorts" class="nav__link">Resorts</a>
+        <a href="index.html#services" class="nav__link">Services</a>
+        <a href="index.html#contact" class="nav__link nav__cta">Book now</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="section">
+      <div id="resortDetail" class="resort-detail reveal">
+        <!-- Resort details will be loaded here -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Reserve Modal -->
+  <div id="reserveModal" class="modal">
+    <div class="modal__overlay" data-close-modal></div>
+    <div class="modal__dialog reveal">
+      <button class="modal__close" type="button" data-close-modal aria-label="Close reservation modal">×</button>
+      <div class="modal__header">
+        <div>
+          <p class="eyebrow">Reserve</p>
+          <h2 id="modalResortName" class="modal__title">Resort name</h2>
+          <p id="modalResortLocation" class="modal__subtitle">Location</p>
+        </div>
+        <div class="modal__price" id="modalResortPrice">₱0/night</div>
+      </div>
+      <form id="reserveForm" class="modal__form">
+        <label class="sr-only" for="modalDates">Date</label>
+        <input id="modalDates" name="dates" type="text" placeholder="Travel dates" required />
+        
+        <label class="sr-only" for="modalGuests">Number of guests</label>
+        <input id="modalGuests" name="guests" type="number" min="1" placeholder="Number of guests" required />
+        
+        <label class="sr-only" for="modalContact">Contact</label>
+        <input id="modalContact" name="contact" type="text" placeholder="Phone or email" required />
+        
+        <label class="sr-only" for="modalNotes">Notes</label>
+        <textarea id="modalNotes" name="notes" rows="3" placeholder="Special requests or notes"></textarea>
+        
+        <button type="submit" class="button button--primary button--large">Rent Now</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <span class="logo__mark">✦</span>
+      <span class="logo__text">Azure Resorts</span>
+    </div>
+    <p>Curated stays in the world's most relaxing destinations.</p>
+    <div class="footer__links">
+      <a href="index.html">Home</a>
+      <a href="index.html#resorts">Resorts</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+  </footer>
+
+  <script src="resort-detail.js"></script>
+</body>
+</html>
+
